@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=440&color=0:0D1117,50:123B6D,100:00D9FF&text=Muzammil%20Ghaffar&fontColor=FFFFFF&fontSize=52&fontAlignY=45&desc=DATA%20SCIENCE%20%7C%20AI%20%7C%20SMART%20SYSTEMS&descSize=16&descAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:0D1117,50:123B6D,100:00D9FF&text=Muzammil%20Ghaffar&fontColor=FFFFFF&fontSize=40&fontAlignY=48&desc=DATA%20SCIENCE%20%7C%20AI%20%7C%20SMART%20SYSTEMS&descSize=15&descAlignY=68&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/satti-112">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Data+Science+Undergraduate;Building+AI-powered+Applications;Exploring+Machine+Learning+%26+RAG;Turning+Data+into+Intelligent+Systems" alt="Typing introduction" />
